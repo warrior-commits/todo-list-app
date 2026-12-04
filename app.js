@@ -118,10 +118,20 @@
     btn.addEventListener("click",()=>{
         currentfilter=btn.textContent.trim().toLowerCase()
         filterbtn.forEach(b=>b.classList.remove("choosen"))
-        btn.classList.add("choose")
+        btn.classList.add("choosen")
         populateTodos()
     })
   })
+
+//   const textspans=document.querySelectorAll(".todo-text")
+//  textspans.forEach(span=>{
+//     span.addEventListener("dblclick",()=>{
+//        const input=document.createElement("input")
+//         input.value=span.textContent
+//         span.replaceWith(input)
+//         input.focus()
+//     })
+//  })
 
          populateTodos()
 
