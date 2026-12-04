@@ -1,0 +1,1 @@
+hey this is a todo list app in this the HTML and CSS have been written from scratch and the JS is refactored and extented with features
