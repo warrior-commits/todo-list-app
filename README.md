@@ -17,4 +17,4 @@ A simple todo list built with HTML, CSS and JavaScript. Tasks are saved in the b
 
 ## Run it locally
 Download the files and open `index.html` in your browser.
-![screenshot](Screenshot.png)
+![screenshot](screenshot.png)
