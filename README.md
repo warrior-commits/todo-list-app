@@ -13,7 +13,7 @@ A simple todo list built with HTML, CSS and JavaScript. Tasks are saved in the b
 
 ## What I built
 - HTML and CSS written by me from scratch
-- JavaScript based on a tutorial, then refactored and extended by me with [list your own features here]
+- JavaScript based on a tutorial, then refactored and extended by me with [made the filter button like active and completed work as they were given as homework by my mentor]
 
 ## Run it locally
 Download the files and open `index.html` in your browser.
