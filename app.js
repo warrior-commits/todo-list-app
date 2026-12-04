@@ -86,23 +86,12 @@ const populateTodos = () => {
         })
     })
 
-    const textspans = document.querySelectorAll(".todo-text")
-    textspans.forEach(span => {
-        span.addEventListener("dblclick", () => {
-            const input = document.createElement("input")
-            input.value = span.textContent
-            span.replaceWith(input)
-            input.focus()
-        })
-    })
-
-
     remainingCount.innerHTML = todos.filter((item) => { return item.iscompleted != true }).length
 
 }
 
-Addbtn.addEventListener("click", () => {
-    todoText = inputTag.value
+const addTodo=()=>{
+ todoText = inputTag.value
     if (todoText.trim().length < 4) {
         alert("you cant add a todo that small")
         return
@@ -117,7 +106,20 @@ Addbtn.addEventListener("click", () => {
     remainingCount.innerHTML = todos.filter((item) => { return item.iscompleted != true }).length
     localStorage.setItem("todos", JSON.stringify(todos))
     populateTodos()
+}
+Addbtn.addEventListener("click",addTodo)
+inputTag.addEventListener("keydown",(e)=>{
+    if(e.key==="Enter"){
+        addTodo()
+    }
 })
+   
+
+
+
+
+
+
 
 clearCompletedBtn.addEventListener("click", () => {
     todos = todos.filter(todo => todo.iscompleted == false)
